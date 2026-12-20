@@ -1,0 +1,6 @@
+{
+  "name": "Kantho Studio",
+  "description": "Male-first Bangla (bn-BD) and English text-to-speech voice studio powered by Gemini TTS and Browser System Voices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
